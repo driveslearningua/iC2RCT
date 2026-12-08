@@ -1,5 +1,5 @@
 // кеш для роботи без інтернету; при оновленні програми змініть VER
-const VER='ic2rct-1',FILES=['./','index.html','params_ic2.json','manifest.webmanifest','icon-192.png','icon-512.png'];
+const VER='ic2rct-2',FILES=['./','index.html','params_ic2.json','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VER).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=VER).map(x=>caches.delete(x)))));self.clients.claim()});
 // спершу мережа (щоб оновлення приходили одразу), без мережі — кеш
