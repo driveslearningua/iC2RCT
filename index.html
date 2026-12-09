@@ -162,7 +162,7 @@ const withEn=()=>lang=='UK_EN'||lang=='PL'||lang=='KK';
 function T(k,...a){let s=k;const L=uiLang();if(L!='uk'){const e=I18N[k];s=e?(e[L]||e.en||k):k}a.forEach((x,i)=>{s=s.split('{'+i+'}').join(String(x))});return s}
 let db=null,lang=(()=>{try{const l=localStorage.getItem('ic2lang');return l=='UK'?'UK':'UK_EN'}catch(e){return 'UK_EN'}})(),stack=['connect'],addr=1,client=null,gen=0,busy=false,autoOn=false,autoT=null,curRows=[];
 const values=new Map(),overrides={};
-let prefs={baud:9600,addr:1,eeprom:true};
+let prefs={baud:115200,addr:1,eeprom:true};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ic2prefs')||'{}'))}catch(e){}
 const savePrefs=()=>{try{localStorage.setItem('ic2prefs',JSON.stringify(prefs))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
