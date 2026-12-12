@@ -1,12 +1,12 @@
 {
- "name": "iC2 RCT — налаштування iC2-Micro",
- "short_name": "iC2 RCT",
+ "name": "Конфігуратор ПЧ — iC2-Micro",
+ "short_name": "Конфігуратор ПЧ",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
  "background_color": "#fafafa",
- "theme_color": "#0b4fa3",
+ "theme_color": "#294d2a",
  "icons": [
   {
    "src": "icon-192.png",
